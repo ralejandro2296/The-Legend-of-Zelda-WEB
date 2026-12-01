@@ -1,0 +1,50 @@
+:root {
+  /* Provisional, sujeto a cambios */
+  --color-primario: #2e6b3a;    /* verde bosque */
+  --color-secundario: #c9a227;  /* dorado Trifuerza */
+  --color-fondo: #12202b;       /* azul oscuro */
+  --color-texto: #f2ead3;       /* crema */
+
+  --fuente-titulos: 'Cinzel', serif;
+  --fuente-texto: 'Lato', sans-serif;
+}
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-texto);
+}
+
+h1, h2, h3 {
+  font-family: var(--fuente-titulos);
+  color: var(--color-secundario);
+}
+
+nav a {
+  color: var(--color-texto);
+  margin-right: 1rem;
+}
+
+nav a:hover {
+  color: var(--color-secundario);
+}
+
+.tarjetas-personajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.personaje {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--color-secundario);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.personaje .rol {
+  color: var(--color-secundario);
+  font-style: italic;
+  margin-top: 0;
+}
