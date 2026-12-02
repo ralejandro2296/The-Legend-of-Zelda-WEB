@@ -23,3 +23,57 @@ h1, h2, h3 {
 h4, .subtitulo-hyrule {
   font-family: var(--font-subtitulo);
 }
+/* 4.o commit: ajustes de diseno, colores y presentacion del conjunto */
+body {
+  background-color: #0e1613;
+  color: #f4f1ea;
+  margin: 0;
+  padding: 0;
+}
+
+#cronologia {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+#cronologia h1,
+#cronologia h2 {
+  color: #d9a441;
+}
+
+.subtitulo-hyrule {
+  color: #9ec5b5;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.contenedor-imagen-cronologia {
+  margin: 1.5rem 0 2rem;
+  text-align: center;
+  background-color: #16241f;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(217, 164, 65, 0.35);
+}
+
+.contenedor-imagen-cronologia img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.contenedor-imagen-cronologia figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #c8d6cf;
+}
+
+.explicacion-cronologia p,
+.explicacion-cronologia li {
+  margin-bottom: 0.85rem;
+}
+
+.explicacion-cronologia ul {
+  padding-left: 1.5rem;
+}
