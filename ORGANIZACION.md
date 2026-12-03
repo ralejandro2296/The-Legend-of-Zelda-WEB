@@ -15,3 +15,8 @@
 
 ## Guía de Estilo (Provisional)
 - **Nota:** La paleta de colores, tipografías y estilos iniciales son provisionales y están sujetos a ajustes durante el desarrollo en equipo.
+
+## Seguimiento (2 de diciembre de 2026)
+- **Ramas revisadas:** `rama-alfonso`, `rama-jesus` y `rama-isabella` tienen avances; `rama-gianluca` aun no figura en el remoto.
+- **Acuerdo con Gianluca:** Inicia su trabajo en **Juegos destacados** entre hoy y mañana, con avance comprometido hasta el **viernes 4 de diciembre de 2026**.
+- **Cuenta de Alfonso:** Al haber compartido equipo previamente, en adelante Alfonso debe usar su propia identidad/cuenta de Git (`user.name` y `user.email`) en sus commits.
