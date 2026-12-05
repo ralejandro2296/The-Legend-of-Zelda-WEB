@@ -1,0 +1,22 @@
+﻿:root {
+  --zelda-panel-bg: #141b24;
+  --zelda-borde-sutil: #2c3b4e;
+  --zelda-texto-principal: #f3f6fa;
+  --zelda-texto-secundario: #b8c4d4;
+  --zelda-acento: #d4af37;
+}
+
+.seccion-juegos {
+  padding: 2rem 1rem;
+  background-color: var(--zelda-panel-bg);
+  color: var(--zelda-texto-principal);
+}
+
+.seccion-juegos__subtitulo {
+  color: var(--zelda-texto-secundario);
+}
+
+.top-juegos-grid {
+  display: grid;
+  gap: 1rem;
+}
