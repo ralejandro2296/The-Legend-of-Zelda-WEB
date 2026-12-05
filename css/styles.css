@@ -133,3 +133,34 @@ body {
   text-align: center;
   color: #f4f1ea;
 }
+
+/* Dia 3: botones de filtro por linea temporal */
+.filtros-cronologia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.btn-filtro {
+  background-color: #16241f;
+  color: #f4f1ea;
+  border: 1px solid rgba(217, 164, 65, 0.5);
+  border-radius: 6px;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-filtro:hover {
+  border-color: #ffd573;
+  color: #ffd573;
+}
+
+.btn-filtro.activo {
+  background-color: #d9a441;
+  color: #0e1613;
+  border-color: #d9a441;
+}
