@@ -6,16 +6,27 @@
   --font-titulo: 'Cinzel', serif;
   --font-subtitulo: 'Cormorant Garamond', serif;
   --font-cuerpo: 'Plus Jakarta Sans', sans-serif;
+
+  /* Variables de color (provisionales, sujetas a cambios) */
+  --color-primario: #2e6b3a;
+  --color-secundario: #c9a227;
+  --color-fondo: #12202b;
+  --color-texto: #f2ead3;
 }
 
 /* Aplicación base */
 body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
   font-family: var(--font-cuerpo);
   line-height: 1.6;
 }
 
 h1, h2, h3 {
   font-family: var(--font-titulo);
+  color: var(--color-secundario);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -23,14 +34,18 @@ h1, h2, h3 {
 h4, .subtitulo-hyrule {
   font-family: var(--font-subtitulo);
 }
-/* 4.o commit: ajustes de diseno, colores y presentacion del conjunto */
-body {
-  background-color: #0e1613;
-  color: #f4f1ea;
-  margin: 0;
-  padding: 0;
+
+/* Navegación */
+nav a {
+  color: var(--color-texto);
+  margin-right: 1rem;
 }
 
+nav a:hover {
+  color: var(--color-secundario);
+}
+
+/* Sección de cronología */
 #cronologia {
   max-width: 960px;
   margin: 0 auto;
@@ -76,4 +91,25 @@ body {
 
 .explicacion-cronologia ul {
   padding-left: 1.5rem;
+}
+
+/* Tarjetas de personajes */
+.tarjetas-personajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.personaje {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--color-secundario);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.personaje .rol {
+  color: var(--color-secundario);
+  font-style: italic;
+  margin-top: 0;
 }
