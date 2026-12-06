@@ -164,3 +164,85 @@ body {
   color: #0e1613;
   border-color: #d9a441;
 }
+
+/* Dia 4: barra de navegacion y enlaces entre secciones */
+html {
+  scroll-behavior: smooth;
+}
+
+.barra-navegacion {
+  background-color: #111c18;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.4);
+  padding: 0.85rem 1.25rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.barra-navegacion nav {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.marca-hyrule {
+  color: #f0be5b;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.enlaces-nav {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.enlaces-nav a {
+  color: #f4f1ea;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: 5px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.enlaces-nav a:hover,
+.enlaces-nav a[aria-current="page"] {
+  color: #0e1613;
+  background-color: #d9a441;
+}
+
+.pie-cronologia {
+  max-width: 960px;
+  margin: 2.5rem auto 1.5rem;
+  padding: 1.25rem;
+  border-top: 1px solid rgba(217, 164, 65, 0.3);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.btn-volver-arriba {
+  background-color: #16241f;
+  color: #f0be5b;
+  border: 1px solid rgba(217, 164, 65, 0.55);
+  border-radius: 6px;
+  padding: 0.45rem 0.85rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-volver-arriba:hover {
+  background-color: #d9a441;
+  color: #0e1613;
+}
