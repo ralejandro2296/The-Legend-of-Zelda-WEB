@@ -61,9 +61,15 @@
 }
 
 .juego-card__titulo {
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.35rem 0;
   font-size: 1.15rem;
   color: var(--zelda-texto-principal);
+}
+
+.juego-card__meta {
+  margin: 0 0 0.65rem 0;
+  font-size: 0.85rem;
+  color: var(--zelda-acento);
 }
 
 .juego-card__descripcion {
