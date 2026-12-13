@@ -1,5 +1,6 @@
-﻿:root {
+:root {
   --zelda-panel-bg: #141b24;
+  --zelda-card-bg: #1b2430;
   --zelda-borde-sutil: #2c3b4e;
   --zelda-texto-principal: #f3f6fa;
   --zelda-texto-secundario: #b8c4d4;
@@ -7,16 +8,67 @@
 }
 
 .seccion-juegos {
-  padding: 2rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
   background-color: var(--zelda-panel-bg);
   color: var(--zelda-texto-principal);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.seccion-juegos__cabecera {
+  margin-bottom: 1.75rem;
+}
+
+.seccion-juegos__cabecera h2 {
+  margin: 0 0 0.4rem 0;
+  color: var(--zelda-acento);
 }
 
 .seccion-juegos__subtitulo {
+  margin: 0;
   color: var(--zelda-texto-secundario);
 }
 
 .top-juegos-grid {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.juego-card {
+  background-color: var(--zelda-card-bg);
+  border: 1px solid var(--zelda-borde-sutil);
+  border-radius: 10px;
+  padding: 1.25rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.juego-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--zelda-acento);
+}
+
+.juego-card__rank {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--zelda-panel-bg);
+  background-color: var(--zelda-acento);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.juego-card__titulo {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.15rem;
+  color: var(--zelda-texto-principal);
+}
+
+.juego-card__descripcion {
+  margin: 0;
+  color: var(--zelda-texto-secundario);
+  line-height: 1.55;
+  font-size: 0.95rem;
 }
