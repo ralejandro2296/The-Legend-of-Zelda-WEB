@@ -3,103 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juegos Destacados - The Legend of Zelda</title>
+  <title>Juegos Destacados — The Legend of Zelda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/juegos-destacados.css">
 </head>
 <body>
-  <section id="juegos-destacados" class="seccion-juegos" aria-labelledby="titulo-juegos-destacados">
-    <header class="seccion-juegos__cabecera">
-      <h2 id="titulo-juegos-destacados">Juegos destacados: Top 5</h2>
-      <p class="seccion-juegos__subtitulo">Cinco entregas clave evaluadas por impacto en la saga y diseÃ±o de juego.</p>
-    </header>
+  <header>
+    <h1>The Legend of Zelda</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#personajes">Personajes</a></li>
+        <li><a href="cronologia.html">Cronología</a></li>
+        <li><a href="juegos-destacados.html">Juegos destacados</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <div id="contenedor-top-5" class="top-juegos-grid" data-total-items="5">
-      <article class="juego-card" data-rank="1">
-        <span class="juego-card__rank">#1</span>
-        <img class="juego-card__imagen" src="img/zelda1.jpg" alt="Portada de The Legend of Zelda: Ocarina of Time">
-        <h3 class="juego-card__titulo">The Legend of Zelda: Ocarina of Time</h3>
-        <p class="juego-card__meta">Lanzamiento: 1998 Â· Nintendo 64</p>
-        <p class="juego-card__descripcion">
-          TransiciÃ³n clave al entorno 3D que introdujo sistemas de fijaciÃ³n de objetivo, estructura de mazmorras y progresiÃ³n temporal.
-        </p>
-      </article>
+  <main class="juegos-destacados">
+    <section>
+      <h2>Juegos destacados: Top 5</h2>
+      <p>Cinco entregas clave evaluadas por impacto en la saga y diseño de juego.</p>
 
-      <article class="juego-card" data-rank="2">
-        <span class="juego-card__rank">#2</span>
-        <img class="juego-card__imagen" src="img/botw.jpg" alt="Portada de The Legend of Zelda: Breath of the Wild">
-        <h3 class="juego-card__titulo">The Legend of Zelda: Breath of the Wild</h3>
-        <p class="juego-card__meta">Lanzamiento: 2017 Â· Nintendo Switch / Wii U</p>
-        <p class="juego-card__descripcion">
-          RediseÃ±o de mundo abierto basado en sistemas fÃ­sicos interactivos, exploraciÃ³n no lineal y resoluciÃ³n abierta de acertijos.
-        </p>
-      </article>
-
-      <article class="juego-card" data-rank="3">
-        <span class="juego-card__rank">#3</span>
-        <img class="juego-card__imagen" src="img/majoras-mask.jpg" alt="Portada de The Legend of Zelda: Majora's Mask">
-        <h3 class="juego-card__titulo">The Legend of Zelda: Majora's Mask</h3>
-        <p class="juego-card__meta">Lanzamiento: 2000 Â· Nintendo 64</p>
-        <p class="juego-card__descripcion">
-          Propuesta centrada en un ciclo temporal de tres dÃ­as, gestiÃ³n de rutinas de personajes y mecÃ¡nicas de transformaciÃ³n con mÃ¡scaras.
-        </p>
-      </article>
-
-      <article class="juego-card" data-rank="4">
-        <span class="juego-card__rank">#4</span>
-        <img class="juego-card__imagen" src="img/links-awakening.jpg" alt="Portada de The Legend of Zelda: Skyward Sword">
-        <h3 class="juego-card__titulo">The Legend of Zelda: Skyward Sword</h3>
-        <p class="juego-card__meta">Lanzamiento: 2011 Â· Nintendo Wii</p>
-        <p class="juego-card__descripcion">
-          Inicio cronolÃ³gico de la saga que narra la forja de la Espada Maestra, exploraciÃ³n aÃ©rea entre islas flotantes y combate direccional.
-        </p>
-      </article>
-
-      <article class="juego-card" data-rank="5">
-        <span class="juego-card__rank">#5</span>
-        <img class="juego-card__imagen" src="img/totk.jpg" alt="Portada de The Legend of Zelda: Tears of the Kingdom">
-        <h3 class="juego-card__titulo">The Legend of Zelda: Tears of the Kingdom</h3>
-        <p class="juego-card__meta">Lanzamiento: 2023 Â· Nintendo Switch</p>
-        <p class="juego-card__descripcion">
-          ExpansiÃ³n vertical del mapa entre cielo, superficie y subsuelo junto con sistemas de ensamblaje fÃ­sico y combinaciÃ³n de objetos.
-        </p>
-      </article>
-    </div>
-
-    <div class="menciones-honorificas">
-      <h3 class="menciones-honorificas__titulo">Menciones honorÃ­ficas</h3>
-      <div class="top-juegos-grid">
-        <article class="juego-card juego-card--mencion">
-          <span class="juego-card__rank">MenciÃ³n</span>
-          <img class="juego-card__imagen" src="img/twilight-princess.jpg" alt="Portada de The Legend of Zelda: Twilight Princess">
-          <h4 class="juego-card__titulo">The Legend of Zelda: Twilight Princess</h4>
-          <p class="juego-card__meta">Lanzamiento: 2006 Â· GameCube / Wii</p>
-          <p class="juego-card__descripcion">
-            Tono Ã©pico y oscuro con alternancia entre forma humana y lobo, combates a caballo y mazmorras de gran escala.
-          </p>
+      <div class="top5-grid">
+        <article class="juego-card">
+          <span class="juego-card__badge">#1</span>
+          <img class="juego-card__imagen" src="img/zelda1.jpg" alt="Portada de The Legend of Zelda: Ocarina of Time">
+          <h3>The Legend of Zelda: Ocarina of Time</h3>
+          <p class="juego-card__meta">Lanzamiento: 1998 · Nintendo 64</p>
+          <p>Transición clave al entorno 3D que introdujo sistemas de fijación de objetivo, estructura de mazmorras y progresión temporal.</p>
         </article>
 
-        <article class="juego-card juego-card--mencion">
-          <span class="juego-card__rank">MenciÃ³n</span>
-          <img class="juego-card__imagen" src="img/wind-waker.jpg" alt="Portada de The Legend of Zelda: The Wind Waker">
-          <h4 class="juego-card__titulo">The Legend of Zelda: The Wind Waker</h4>
-          <p class="juego-card__meta">Lanzamiento: 2002 Â· Nintendo GameCube</p>
-          <p class="juego-card__descripcion">
-            DirecciÃ³n artÃ­stica cel-shading atemporal y exploraciÃ³n marÃ­tima abierta a travÃ©s del Gran Mar.
-          </p>
+        <article class="juego-card">
+          <span class="juego-card__badge">#2</span>
+          <img class="juego-card__imagen" src="img/botw.jpg" alt="Portada de The Legend of Zelda: Breath of the Wild">
+          <h3>The Legend of Zelda: Breath of the Wild</h3>
+          <p class="juego-card__meta">Lanzamiento: 2017 · Nintendo Switch / Wii U</p>
+          <p>Rediseño de mundo abierto basado en sistemas físicos interactivos, exploración no lineal y resolución abierta de acertijos.</p>
         </article>
 
-        <article class="juego-card juego-card--mencion">
-          <span class="juego-card__rank">MenciÃ³n</span>
-          <img class="juego-card__imagen" src="img/alttp.jpg" alt="Portada de The Legend of Zelda: A Link to the Past">
-          <h4 class="juego-card__titulo">The Legend of Zelda: A Link to the Past</h4>
-          <p class="juego-card__meta">Lanzamiento: 1991 Â· Super Nintendo</p>
-          <p class="juego-card__descripcion">
-            ConsolidÃ³ la fÃ³rmula clÃ¡sica en 2D con el concepto de mundos paralelos (Luz y Tinieblas) y objetos esenciales para el avance.
-          </p>
+        <article class="juego-card">
+          <span class="juego-card__badge">#3</span>
+          <img class="juego-card__imagen" src="img/majoras-mask.jpg" alt="Portada de The Legend of Zelda: Majora's Mask">
+          <h3>The Legend of Zelda: Majora's Mask</h3>
+          <p class="juego-card__meta">Lanzamiento: 2000 · Nintendo 64</p>
+          <p>Propuesta centrada en un ciclo temporal de tres días, gestión de rutinas de personajes y mecánicas de transformación con máscaras.</p>
+        </article>
+
+        <article class="juego-card">
+          <span class="juego-card__badge">#4</span>
+          <img class="juego-card__imagen" src="img/links-awakening.jpg" alt="Portada de The Legend of Zelda: Skyward Sword">
+          <h3>The Legend of Zelda: Skyward Sword</h3>
+          <p class="juego-card__meta">Lanzamiento: 2011 · Nintendo Wii</p>
+          <p>Inicio cronológico de la saga que narra la forja de la Espada Maestra, exploración aérea entre islas flotantes y combate direccional.</p>
+        </article>
+
+        <article class="juego-card">
+          <span class="juego-card__badge">#5</span>
+          <img class="juego-card__imagen" src="img/totk.jpg" alt="Portada de The Legend of Zelda: Tears of the Kingdom">
+          <h3>The Legend of Zelda: Tears of the Kingdom</h3>
+          <p class="juego-card__meta">Lanzamiento: 2023 · Nintendo Switch</p>
+          <p>Expansión vertical del mapa entre cielo, superficie y subsuelo junto con sistemas de ensamblaje físico y combinación de objetos.</p>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section>
+      <h2>Menciones honoríficas</h2>
+
+      <div class="menciones-grid">
+        <article class="juego-card">
+          <span class="juego-card__badge">Mención</span>
+          <img class="juego-card__imagen" src="img/twilight-princess.jpg" alt="Portada de The Legend of Zelda: Twilight Princess">
+          <h3>The Legend of Zelda: Twilight Princess</h3>
+          <p class="juego-card__meta">Lanzamiento: 2006 · GameCube / Wii</p>
+          <p>Tono épico y oscuro con alternancia entre forma humana y lobo, combates a caballo y mazmorras de gran escala.</p>
+        </article>
+
+        <article class="juego-card">
+          <span class="juego-card__badge">Mención</span>
+          <img class="juego-card__imagen" src="img/wind-waker.jpg" alt="Portada de The Legend of Zelda: The Wind Waker">
+          <h3>The Legend of Zelda: The Wind Waker</h3>
+          <p class="juego-card__meta">Lanzamiento: 2002 · Nintendo GameCube</p>
+          <p>Dirección artística cel-shading atemporal y exploración marítima abierta a través del Gran Mar.</p>
+        </article>
+
+        <article class="juego-card">
+          <span class="juego-card__badge">Mención</span>
+          <img class="juego-card__imagen" src="img/alttp.jpg" alt="Portada de The Legend of Zelda: A Link to the Past">
+          <h3>The Legend of Zelda: A Link to the Past</h3>
+          <p class="juego-card__meta">Lanzamiento: 1991 · Super Nintendo</p>
+          <p>Consolidó la fórmula clásica en 2D con el concepto de mundos paralelos (Luz y Tinieblas) y objetos esenciales para el avance.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto académico - The Legend of Zelda</p>
+  </footer>
 </body>
 </html>
-
