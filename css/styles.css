@@ -1,8 +1,8 @@
 :root {
   /* Provisional, sujeto a cambios */
   --color-primario: #2e6b3a;    /* verde bosque */
-  --color-secundario: #c9a227;  /* dorado Trifuerza */
-  --color-fondo: #12202b;       /* azul oscuro */
+  --color-secundario: #FFD700;  /* dorado */
+  --color-fondo: #070038;       /* azul profundo */
   --color-texto: #f2ead3;       /* crema */
 
   --fuente-titulos: 'Cinzel', serif;
