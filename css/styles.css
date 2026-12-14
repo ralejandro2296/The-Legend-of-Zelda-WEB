@@ -431,3 +431,24 @@ header .marca-hyrule,
 header .marca-hyrule:hover {
   color: #c9a227 !important;
 }
+
+.marca-grupo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-right: auto;
+}
+
+.marca-logo {
+  height: 40px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.marca-grupo h1,
+.marca-grupo .marca-hyrule {
+  margin: 0 !important;
+  margin-right: 0 !important;
+  color: #c9a227 !important;
+}
