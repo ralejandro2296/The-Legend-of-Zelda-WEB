@@ -325,3 +325,68 @@ header h1 {
   font-size: 2.1rem;
   letter-spacing: 0.08em;
 }
+
+/* Encabezado unificado y enlaces tipo botón */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+}
+
+header h1,
+.site-header h1,
+.navbar-brand {
+  font-size: 2.1rem !important;
+  letter-spacing: 0.08em;
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+header nav ul,
+nav ul,
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a,
+nav a,
+#cronologia a,
+#juegos-destacados a {
+  display: inline-block;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid #c9a227;
+  border-radius: 6px;
+  background-color: rgba(201, 162, 39, 0.12);
+  color: #f4e4b2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+header nav a:hover,
+nav a:hover,
+#cronologia a:hover,
+#juegos-destacados a:hover {
+  background-color: #c9a227;
+  color: #0e1613;
+  transform: translateY(-1px);
+}
+
+/* Tamaño y alineación del título principal de Cronología */
+.cronologia-header h1,
+main h1,
+#cronologia-titulo {
+  font-size: 2.1rem;
+  text-align: left;
+  margin-left: 0;
+}
