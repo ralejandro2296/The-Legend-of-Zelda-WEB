@@ -390,3 +390,18 @@ main h1,
   text-align: left;
   margin-left: 0;
 }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+}
+
+header > a:first-child,
+header h1 {
+  margin-right: auto;
+  text-align: left;
+}
