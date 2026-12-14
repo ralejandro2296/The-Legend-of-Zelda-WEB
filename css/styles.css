@@ -1,8 +1,8 @@
-﻿/* ImportaciÃ³n de tipografÃ­as desde Google Fonts - TemÃ¡tica The Legend of Zelda */
+﻿/* Importación de tipografías desde Google Fonts - Temática The Legend of Zelda */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
 
 :root {
-  /* Variables de tipografÃ­a */
+  /* Variables de tipografía */
   --font-titulo: 'Cinzel', serif;
   --font-subtitulo: 'Cormorant Garamond', serif;
   --font-cuerpo: 'Plus Jakarta Sans', sans-serif;
@@ -14,7 +14,11 @@
   --color-texto: #f2ead3;
 }
 
-/* AplicaciÃ³n base */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Aplicación base */
 body {
   margin: 0;
   padding: 0;
@@ -35,7 +39,7 @@ h4, .subtitulo-hyrule {
   font-family: var(--font-subtitulo);
 }
 
-/* NavegaciÃ³n */
+/* Navegación */
 nav a {
   color: var(--color-texto);
   margin-right: 1rem;
@@ -45,7 +49,57 @@ nav a:hover {
   color: var(--color-secundario);
 }
 
-/* SecciÃ³n de cronologÃ­a */
+.barra-navegacion {
+  background-color: #111c18;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.4);
+  padding: 0.85rem 1.25rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.barra-navegacion nav {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.marca-hyrule {
+  color: #f0be5b;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.enlaces-nav {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.enlaces-nav a {
+  color: #f4f1ea;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: 5px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.enlaces-nav a:hover,
+.enlaces-nav a[aria-current="page"] {
+  color: #0e1613;
+  background-color: #d9a441;
+}
+
+/* Sección de cronología */
 #cronologia {
   max-width: 960px;
   margin: 0 auto;
@@ -93,6 +147,112 @@ nav a:hover {
   padding-left: 1.5rem;
 }
 
+.rama-temporal {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: rgba(22, 36, 31, 0.75);
+  border: 1px solid rgba(217, 164, 65, 0.3);
+  border-radius: 10px;
+}
+
+.rama-temporal h3 {
+  color: #f0be5b;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.galeria-juegos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.tarjeta-juego {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #111c18;
+  border: 2px solid #c8963e;
+  border-radius: 8px;
+  padding: 0.65rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-juego:hover {
+  transform: translateY(-6px);
+  border-color: #ffd573;
+  box-shadow: 0 10px 20px rgba(217, 164, 65, 0.28);
+}
+
+.tarjeta-juego img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid rgba(217, 164, 65, 0.45);
+}
+
+.tarjeta-juego span {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  color: #f4f1ea;
+}
+
+.filtros-cronologia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.btn-filtro {
+  background-color: #16241f;
+  color: #f4f1ea;
+  border: 1px solid rgba(217, 164, 65, 0.5);
+  border-radius: 6px;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-filtro:hover {
+  border-color: #ffd573;
+  color: #ffd573;
+}
+
+.pie-cronologia {
+  max-width: 960px;
+  margin: 2.5rem auto 1.5rem;
+  padding: 1.25rem;
+  border-top: 1px solid rgba(217, 164, 65, 0.3);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.btn-volver-arriba {
+  background-color: #16241f;
+  color: #f0be5b;
+  border: 1px solid rgba(217, 164, 65, 0.55);
+  border-radius: 6px;
+  padding: 0.45rem 0.85rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-volver-arriba:hover {
+  background-color: #d9a441;
+  color: #0e1613;
+}
+
 /* Tarjetas de personajes */
 .tarjetas-personajes {
   display: grid;
@@ -113,54 +273,3 @@ nav a:hover {
   font-style: italic;
   margin-top: 0;
 }
-:root {
-  /* Provisional, sujeto a cambios */
-  --color-primario: #2e6b3a;    /* verde bosque */
-  --color-secundario: #c9a227;  /* dorado Trifuerza */
-  --color-fondo: #12202b;       /* azul oscuro */
-  --color-texto: #f2ead3;       /* crema */
-
-  --fuente-titulos: 'Cinzel', serif;
-  --fuente-texto: 'Lato', sans-serif;
-}
-
-body {
-  background: var(--color-fondo);
-  color: var(--color-texto);
-  font-family: var(--fuente-texto);
-}
-
-h1, h2, h3 {
-  font-family: var(--fuente-titulos);
-  color: var(--color-secundario);
-}
-
-nav a {
-  color: var(--color-texto);
-  margin-right: 1rem;
-}
-
-nav a:hover {
-  color: var(--color-secundario);
-}
-
-.tarjetas-personajes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-}
-
-.personaje {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--color-secundario);
-  border-radius: 8px;
-  padding: 1rem 1.25rem;
-}
-
-.personaje .rol {
-  color: var(--color-secundario);
-  font-style: italic;
-  margin-top: 0;
-}
-

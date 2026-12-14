@@ -8,6 +8,18 @@
 </head>
 <body>
 
+  <div id="top"></div>
+  <header class="barra-navegacion">
+    <nav aria-label="Navegación principal">
+      <a href="index.html" class="marca-hyrule">Hyrule Web</a>
+      <ul class="enlaces-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cronologia.html" aria-current="page">Cronología</a></li>
+        <li><a href="#cronologia">Líneas temporales</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
     <section id="cronologia">
       <h1>Cronología Oficial de Hyrule</h1>
@@ -23,6 +35,14 @@
         <p>
           La cronología oficial de <strong>The Legend of Zelda</strong> organiza los juegos de la saga según el orden histórico de los acontecimientos y las consecuencias de los viajes en el tiempo tras <em>Ocarina of Time</em>:
         </p>
+
+        <div class="filtros-cronologia" role="group" aria-label="Filtrar por línea temporal">
+          <button type="button" class="btn-filtro activo" data-filtro="todas">Todas</button>
+          <button type="button" class="btn-filtro" data-filtro="derrotado">Héroe Derrotado</button>
+          <button type="button" class="btn-filtro" data-filtro="nino">Era del Niño</button>
+          <button type="button" class="btn-filtro" data-filtro="adulto">Era del Adulto</button>
+          <button type="button" class="btn-filtro" data-filtro="convergencia">Convergencia</button>
+        </div>
 
         <div class="rama-temporal" data-linea="derrotado">
           <h3>1. Línea del Héroe Derrotado</h3>
@@ -99,5 +119,11 @@
     </section>
   </main>
 
+  <footer class="pie-cronologia">
+    <p>Sección de Cronología Oficial — The Legend of Zelda</p>
+    <a href="#top" class="btn-volver-arriba">↑ Volver arriba</a>
+  </footer>
+
+  <script src="js/filtro-cronologia.js"></script>
 </body>
 </html>
