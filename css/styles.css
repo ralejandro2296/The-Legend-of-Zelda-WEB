@@ -425,3 +425,9 @@ header .marca-hyrule:hover {
   color: inherit;
   transform: none;
 }
+
+header h1,
+header .marca-hyrule,
+header .marca-hyrule:hover {
+  color: #c9a227 !important;
+}
